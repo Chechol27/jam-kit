@@ -1,0 +1,23 @@
+{
+    "name": "Unity.jam-kit.CodeGen",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f7451dc7aab67325f8f2bbf496aee6f0",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Unity.CompilationPipeline.Common.dll",
+        "Mono.Cecil.dll",
+        "Mono.Cecil.Pdb.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

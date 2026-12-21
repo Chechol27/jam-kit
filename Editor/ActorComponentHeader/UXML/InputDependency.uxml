@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <ui:VisualElement name="root" style="flex-grow: 1; flex-direction: row; height: 30px; border-top-width: 1px; border-bottom-width: 1px; border-left-color: rgba(255, 255, 255, 0.078); border-right-color: rgba(255, 255, 255, 0.078); border-top-color: rgba(255, 255, 255, 0.078); border-bottom-color: rgba(255, 255, 255, 0.078); border-left-width: 1px; border-right-width: 1px; justify-content: space-around;">
+        <ui:Label text="MethodName" name="lbl_method_name" style="-unity-text-align: middle-left; align-self: auto; align-content: center; width: 33%; left: 10px;"/>
+        <ui:Image source="project://database/Packages/com.xexolio.jam-kit/Editor/Icons/ICO_Link.png?fileID=2800000&amp;guid=183d77b220eec96a9b9ce7435c4dee97&amp;type=3#ICO_Link" tint-color="rgb(0, 255, 133)" name="img_indicator_true" tooltip="Action found in Actor&apos;s input actions" style="width: 33%;"/>
+        <ui:Image source="project://database/Packages/com.xexolio.jam-kit/Editor/Icons/ICO_Link_Broken.png?fileID=2800000&amp;guid=2abe09cecc4ed3da391cecf635879806&amp;type=3#ICO_Link_Broken" tint-color="rgb(255, 0, 94)" name="img_indicator_false" tooltip="Action not found in Actor&apos;s Input Actions" style="display: flex; width: 33%;"/>
+        <ui:Label text="ActionName" name="lbl_action_name" style="-unity-text-align: middle-right; width: 33%; right: 10px;"/>
+    </ui:VisualElement>
+</ui:UXML>

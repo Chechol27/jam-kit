@@ -1,0 +1,26 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; bottom: 0; top: 0; margin-bottom: 10px;">
+        <ui:Foldout text="Actor Component" enabled="true" value="false" style="color: rgb(255, 255, 255); -unity-font-style: bold;">
+            <ui:TabView>
+                <ui:Tab label="Dependencies" name="tab_in_dependencies">
+                    <ui:ScrollView name="scr_in_dependencies"/>
+                    <ui:VisualElement name="vi_no_dependencies_info" style="flex-grow: 1; border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background-color: rgba(0, 0, 0, 0.235); flex-direction: row; -unity-text-align: middle-left; align-self: auto; align-content: flex-start;">
+                        <ui:Image source="project://database/Packages/com.xexolio.jam-kit/Editor/Icons/ICO_Info.png?fileID=2800000&amp;guid=008a8281a8606d03181ee0b1d950dcfa&amp;type=3#ICO_Info" name="mask" style="align-self: flex-start; width: 50px; height: 50px; flex-shrink: 0;"/>
+                        <ui:Label text="Component has no dependencies, it could still be required by another Actor Component" style="color: rgb(241, 241, 241); white-space: pre-wrap; text-overflow: ellipsis;"/>
+                    </ui:VisualElement>
+                </ui:Tab>
+                <ui:Tab label="Input" name="tab_input_dependencies">
+                    <ui:ScrollView name="scr_input_dependencies"/>
+                    <ui:VisualElement name="vi_no_input_dependencies_info" style="flex-grow: 1; border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background-color: rgba(0, 0, 0, 0.235); flex-direction: row; -unity-text-align: middle-left; align-self: auto; align-content: flex-start; display: flex;">
+                        <ui:Image source="project://database/Packages/com.xexolio.jam-kit/Editor/Icons/ICO_Info.png?fileID=2800000&amp;guid=008a8281a8606d03181ee0b1d950dcfa&amp;type=3#ICO_Info" name="mask" style="align-self: flex-start; width: 50px; height: 50px; flex-shrink: 0;"/>
+                        <ui:Label text="Component has no input actions" style="color: rgb(241, 241, 241); white-space: pre-wrap; text-overflow: ellipsis;"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="vi_no_input_listener_error" style="flex-grow: 1; border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background-color: rgba(0, 0, 0, 0.235); flex-direction: row; -unity-text-align: middle-left; align-self: auto; align-content: flex-start;">
+                        <ui:Image source="project://database/Packages/com.xexolio.jam-kit/Editor/Icons/ICO_Info.png?fileID=2800000&amp;guid=008a8281a8606d03181ee0b1d950dcfa&amp;type=3#ICO_Info" name="mask" tint-color="rgb(255, 0, 68)" style="align-self: flex-start; width: 50px; height: 50px; flex-shrink: 0;"/>
+                        <ui:Label text="Actor has no input listener, actions will not be called" style="color: rgb(241, 241, 241); white-space: pre-wrap; text-overflow: ellipsis;"/>
+                    </ui:VisualElement>
+                </ui:Tab>
+            </ui:TabView>
+        </ui:Foldout>
+    </ui:VisualElement>
+</ui:UXML>
