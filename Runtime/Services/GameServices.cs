@@ -10,18 +10,6 @@ public class GameServices : MonoBehaviour
 
     private static GameServices instance;
     
-    private static void InitializeInstance(bool ignoreExisting = false)
-    {
-        if (instance == null || ignoreExisting)
-        {
-            GameObject go = new GameObject("GAME_SERVICES");
-            DontDestroyOnLoad(go);
-            instance = go.AddComponent<GameServices>();
-        }
-    }
-
-    
-    
     /// <summary>
     /// Direct Initialization method, the user needs to know what type of service needs to be initialized
     /// </summary>
@@ -39,6 +27,23 @@ public class GameServices : MonoBehaviour
             initGameService.Init();
         return true;
     }
+
+    private void Create()
+    {
+        
+    }
+    
+    private static void InitializeInstance(bool ignoreExisting = false)
+    {
+        if (instance == null || ignoreExisting)
+        {
+            GameObject go = new GameObject("GAME_SERVICES");
+            DontDestroyOnLoad(go);
+            instance = go.AddComponent<GameServices>();
+        }
+    }
+    
+    
     
     public static TService Get<TService>() where TService : Component, IGameService
     {

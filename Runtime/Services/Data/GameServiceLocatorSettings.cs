@@ -12,11 +12,6 @@ public class GameServiceLocatorSettings : ScriptableObject
     private static GameServiceLocatorSettings instance;
 
     public static GameServiceLocatorSettings Instance => instance;
-    
-    private void SortServices()
-    {
-        
-    }
 
     private void OnEnable()
     {
